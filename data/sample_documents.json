@@ -1,0 +1,35 @@
+[
+  {
+    "id": "karnataka_min_wages_2024",
+    "title": "Karnataka Minimum Wages Act - Construction Workers",
+    "language": "en",
+    "source_url": "https://labour.karnataka.gov.in/minimum-wages",
+    "circular_number": "MWC-2024-01",
+    "department": "Karnataka Labour Department",
+    "date_published": "2024-01-15",
+    "content": "The Karnataka labour department publishes minimum wage rates for construction workers, gig workers, and domestic helpers. Employers must pay at least the listed wage and cannot deduct salary without authorization.",
+    "snippet": "Employers must pay at least the minimum wage for construction workers and gig workers as set by Karnataka labour regulations."
+  },
+  {
+    "id": "pf_esi_guidance",
+    "title": "PF and ESI Compliance Guidance",
+    "language": "en",
+    "source_url": "https://www.epfindia.gov.in/site_docs/PF_ESI_Guidance.pdf",
+    "circular_number": "PF-ESI-2024-05",
+    "department": "Employees' Provident Fund Organisation",
+    "date_published": "2024-03-20",
+    "content": "Employers must register workers for PF if eligible and deposit contributions every month. ESI coverage is mandatory for workers earning below the threshold when the establishment is covered by the scheme.",
+    "snippet": "Employers must register workers for PF and deposit the contributions on time. ESI is required for eligible workers under the applicable rules."
+  },
+  {
+    "id": "labour_office_contacts",
+    "title": "Bengaluru Labour Office Contacts",
+    "language": "en",
+    "source_url": "https://labour.karnataka.gov.in/contact-us",
+    "circular_number": null,
+    "department": "Karnataka Labour Department",
+    "date_published": "2023-12-01",
+    "content": "For complaints, workers can approach the Bengaluru labour office at 080-2297-7044 or visit the local department office. The labour office handles wage theft, safety violations, working hours complaints, and social security issues.",
+    "snippet": "Bengaluru labour office handles wage theft and safety complaints. Call 080-2297-7044 for support."
+  }
+]
